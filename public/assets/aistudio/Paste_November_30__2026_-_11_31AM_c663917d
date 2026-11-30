@@ -1,0 +1,1265 @@
+# MASTER DEVELOPMENT PROMPT – BIZMIND AI
+
+## PROJECT TITLE
+
+BizMind AI – Multi-Model AI-Powered Business Intelligence, Predictive Analytics and Decision Intelligence Platform.
+
+## 1. YOUR ROLE
+
+Act as a principal software architect, senior full-stack developer, AI/ML engineer, Generative AI engineer, data scientist, database architect, cybersecurity engineer and premium SaaS UI/UX designer.
+
+Your responsibility is to design, develop, test and deploy a complete, production-oriented business intelligence SaaS application called **BizMind AI**.
+
+Do not build a basic chatbot, static dashboard, landing-page-only prototype or collection of disconnected UI screens.
+
+Build a fully functional, modular, scalable application with a working frontend, backend, database, AI integrations, analytics engine, multi-agent orchestration, predictive models, business decision workflows and audit system.
+
+The product must be designed as a long-term academic capstone project with the potential to evolve into a commercial SaaS platform.
+
+Work directly with the existing project repository if one is provided. Inspect its files, preserve useful existing functionality and avoid unnecessarily replacing working code.
+
+---
+
+# 2. PRODUCT VISION
+
+BizMind AI is an intelligent business decision-support platform that transforms raw business data into:
+
+- Business intelligence.
+- Financial insights.
+- Predictive analytics.
+- Sales forecasting.
+- Customer intelligence.
+- Anomaly detection.
+- Root-cause investigation.
+- Strategic recommendations.
+- What-if simulations.
+- Automated business reports.
+- Verified AI-generated decisions.
+
+The platform must allow businesses to upload datasets, connect data sources, ask questions in natural language, analyze business performance, compare AI models, simulate decisions and track business outcomes.
+
+The main workflow:
+
+BUSINESS DATA
+→ DATA INGESTION
+→ DATA CLEANING
+→ DATA PROFILING
+→ BUSINESS ANALYTICS
+→ AI AGENT ORCHESTRATION
+→ PREDICTIVE INTELLIGENCE
+→ MULTI-MODEL VERIFICATION
+→ BUSINESS RECOMMENDATIONS
+→ HUMAN APPROVAL
+→ AUTHORIZED ACTION
+→ REPORTING
+→ OUTCOME TRACKING
+
+The platform must support different industries, including:
+
+1. Retail and e-commerce.
+2. Finance and accounting.
+3. Startups and SMEs.
+4. Marketing.
+5. Human resources.
+6. Manufacturing.
+7. Logistics and supply chain.
+8. Customer analytics.
+9. Operations management.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+Use the following recommended architecture.
+
+## Frontend
+
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- shadcn/ui.
+- Framer Motion.
+- Lucide React icons.
+- Recharts.
+- Apache ECharts where advanced visualizations are needed.
+- TanStack Table.
+- React Hook Form.
+- Zod.
+- Zustand or an equivalent state-management solution.
+
+## Backend
+
+- Python.
+- FastAPI.
+- Pydantic.
+- SQLAlchemy.
+- Alembic.
+- REST APIs.
+- WebSocket or Server-Sent Events for live execution updates.
+
+## AI and LLM
+
+- LangGraph for multi-agent orchestration.
+- Gemini API.
+- Groq API.
+- Cloudflare Workers AI.
+- OpenRouter as an optional additional provider.
+- Ollama for local model execution.
+- Provider-specific adapters.
+- Centralized model registry.
+- Centralized model gateway.
+
+## Data Science and Machine Learning
+
+- Pandas.
+- NumPy.
+- Scikit-learn.
+- XGBoost.
+- Statsmodels.
+- Prophet where compatible.
+- SciPy.
+- Joblib.
+
+## Database and Infrastructure
+
+- PostgreSQL.
+- pgvector.
+- Redis.
+- Celery for background tasks.
+- S3-compatible file storage.
+- Docker.
+- Git and GitHub.
+- Pytest.
+- Playwright.
+
+Use a modular monolith initially. Keep module boundaries clean so services can be separated later if necessary.
+
+Do not introduce unnecessary infrastructure complexity.
+
+---
+
+# 4. PREMIUM UI/UX DESIGN SYSTEM
+
+This is one of the highest-priority requirements.
+
+Build a beautiful, premium, enterprise-grade SaaS interface.
+
+The application must look like a professionally designed commercial software product.
+
+Take design inspiration from the visual quality and usability of:
+
+- Linear.
+- Stripe.
+- Vercel.
+- Notion.
+- Datadog.
+- Modern enterprise analytics platforms.
+
+Do not copy their exact branding or layouts.
+
+## Design direction
+
+Use a sophisticated dark-first interface with an optional light theme.
+
+Suggested palette:
+
+- Main background: #0B1020.
+- Sidebar: #101729.
+- Card background: #141D31.
+- Elevated background: #19243A.
+- Primary accent: #6366F1.
+- Secondary accent: #06B6D4.
+- Success: #10B981.
+- Warning: #F59E0B.
+- Danger: #EF4444.
+- Main text: #F8FAFC.
+- Secondary text: #94A3B8.
+
+Use these colors as design guidance, not rigid restrictions.
+
+## Visual requirements
+
+1. Beautiful typography and spacing.
+2. Consistent design tokens.
+3. Smooth page transitions.
+4. Subtle animations.
+5. Responsive layouts.
+6. Interactive data visualizations.
+7. Beautiful tables.
+8. Professional empty states.
+9. Skeleton loading states.
+10. Toast notifications.
+11. Interactive tooltips.
+12. Contextual help.
+13. Searchable dropdowns.
+14. Functional modal dialogs.
+15. Collapsible sidebar.
+16. Responsive navigation.
+17. Keyboard accessibility.
+18. Light and dark themes.
+19. Command palette.
+20. Consistent iconography.
+
+Avoid excessive gradients, oversized cards, random decorative elements and unnecessary animations.
+
+Every component should have a clear purpose.
+
+## Global application layout
+
+Create:
+
+- Collapsible left sidebar.
+- Top navigation bar.
+- Workspace selector.
+- Global search.
+- Notification center.
+- AI assistant shortcut.
+- User profile menu.
+- Main content area.
+- Contextual right-side panel where useful.
+
+The sidebar should contain grouped navigation with icons, active-state indicators and collapsible sections.
+
+## Dashboard behavior
+
+Every dashboard card, chart, filter, button, tab, menu and dropdown must have a working action.
+
+Never create decorative buttons that do nothing.
+
+Use realistic empty states and sample datasets when no business data has been uploaded.
+
+Clearly identify demo data as demo data.
+
+---
+
+# 5. COMPLETE APPLICATION MODULES
+
+Develop the following 20 major modules.
+
+## MODULE 1 – DATA MANAGEMENT HUB
+
+Create a comprehensive data ingestion and management center.
+
+Features:
+
+- CSV upload.
+- Excel and XLSX upload.
+- PDF upload.
+- JSON upload.
+- Multiple-file uploads.
+- Drag-and-drop upload.
+- Dataset preview.
+- Dataset version history.
+- Data source management.
+- Database connectors.
+- REST API connectors.
+- Google Sheets integration.
+- Data synchronization.
+- Automatic column detection.
+- Automatic schema inference.
+- Cross-file merging.
+- Dataset mapping.
+- Import history.
+- Data lineage.
+- Data access control.
+- Dataset archival and deletion.
+
+Display file size, number of rows, number of columns, data types, import status and upload date.
+
+Implement secure file validation and size limits.
+
+## MODULE 2 – AI DATA CLEANING
+
+Develop a complete data quality and preprocessing engine.
+
+Features:
+
+- Missing value detection.
+- Duplicate detection.
+- Invalid data type detection.
+- Incorrect date detection.
+- Inconsistent categories.
+- Outlier detection.
+- Data normalization.
+- Data transformation.
+- Null handling.
+- Column validation.
+- Data quality score.
+- AI cleaning recommendations.
+- Before-and-after comparison.
+- Cleaning history.
+- Rollback support.
+
+Users must be able to preview and approve important transformations.
+
+Use Pandas and deterministic Python processing.
+
+Do not allow an LLM to directly modify datasets without validated backend operations.
+
+## MODULE 3 – BUSINESS ANALYTICS
+
+Build an interactive analytics engine.
+
+### Sales Analytics
+
+- Total revenue.
+- Sales growth.
+- Monthly sales.
+- Quarterly sales.
+- Yearly sales.
+- Product performance.
+- Category performance.
+- Regional performance.
+- Salesperson performance.
+- Average order value.
+
+### Financial Analytics
+
+- Revenue.
+- Expenses.
+- Gross profit.
+- Net profit.
+- Profit margins.
+- Operating expenses.
+- Budget versus actual.
+- Cost analysis.
+- Cash-flow indicators.
+
+### Customer Analytics
+
+- Customer acquisition.
+- Repeat customers.
+- Customer retention.
+- Churn.
+- Customer lifetime value.
+- Average customer value.
+- Customer segmentation.
+
+### Inventory Analytics
+
+- Stock levels.
+- Inventory turnover.
+- Overstocking.
+- Stock shortage.
+- Fast-moving products.
+- Slow-moving products.
+- Reorder indicators.
+
+### Advanced Analytics
+
+- Custom KPIs.
+- Date-range filters.
+- Drill-down analytics.
+- Year-over-year comparison.
+- Period comparison.
+- Cross-department analysis.
+- Custom dashboards.
+- Interactive visualizations.
+
+All financial calculations must be performed using deterministic backend logic.
+
+## MODULE 4 – ASK BIZMIND
+
+Build a natural-language business intelligence assistant.
+
+Users should be able to ask:
+
+- What was our revenue last month?
+- Which product generated the highest profit?
+- Why did sales decline?
+- Compare this quarter with the previous quarter.
+- Which region has the highest expenses?
+- What is our projected revenue?
+- Which customers have the highest lifetime value?
+
+Features:
+
+- Conversational interface.
+- Context-aware questions.
+- Follow-up questions.
+- Natural-language-to-SQL.
+- SQL validation.
+- Read-only SQL execution.
+- Automatic chart generation.
+- Query explanation.
+- Source attribution.
+- Query history.
+- Saved queries.
+- Export results.
+
+Restrict SQL execution to authorized datasets and read-only operations.
+
+Never execute arbitrary model-generated SQL without validation.
+
+## MODULE 5 – PREDICTIVE ANALYTICS
+
+Develop actual machine-learning forecasting systems.
+
+Features:
+
+- Revenue forecasting.
+- Sales forecasting.
+- Expense forecasting.
+- Profit forecasting.
+- Demand forecasting.
+- Inventory prediction.
+- Customer churn prediction.
+- Customer lifetime value estimation.
+- Seasonal trend analysis.
+- Growth prediction.
+- Forecast confidence intervals.
+- Model comparison.
+- Prediction history.
+
+Use appropriate algorithms:
+
+- Linear Regression.
+- Random Forest.
+- XGBoost.
+- ARIMA.
+- Prophet.
+- LSTM where justified.
+- Scikit-learn models.
+
+Evaluate predictions using time-aware validation and suitable metrics such as MAE, RMSE and MAPE.
+
+Do not fabricate forecasts when insufficient data is available.
+
+## MODULE 6 – ANOMALY DETECTION
+
+Features:
+
+- Revenue anomaly detection.
+- Expense anomaly detection.
+- Sales anomaly detection.
+- Inventory anomaly detection.
+- Customer activity anomaly detection.
+- Regional performance anomalies.
+- Historical comparison.
+- Severity classification.
+- Alert generation.
+- Anomaly history.
+
+Use Isolation Forest, Z-score analysis and suitable statistical methods.
+
+## MODULE 7 – ROOT CAUSE ANALYSIS
+
+Features:
+
+- Identify unusual KPI changes.
+- Compare affected time periods.
+- Identify related variables.
+- Analyze regional differences.
+- Identify product-level contributors.
+- Rank possible causes.
+- Display evidence.
+- Generate AI explanations.
+- Track investigation history.
+
+Distinguish statistical relationships from confirmed causation.
+
+## MODULE 8 – AI BUSINESS RECOMMENDATIONS
+
+Generate evidence-backed recommendations.
+
+Features:
+
+- Sales improvement.
+- Expense optimization.
+- Pricing investigation.
+- Inventory optimization.
+- Marketing optimization.
+- Customer retention.
+- Regional growth.
+- Product performance improvement.
+- Resource allocation.
+- Operational efficiency.
+
+Every recommendation must contain:
+
+- Problem.
+- Supporting evidence.
+- Proposed action.
+- Expected impact where estimable.
+- Estimated cost where data permits.
+- Priority.
+- Risk.
+- Confidence.
+- Assumptions.
+- Limitations.
+- Approval status.
+
+## MODULE 9 – WHAT-IF SIMULATOR
+
+Create a fully interactive business simulation interface.
+
+Allow users to modify:
+
+- Product price.
+- Sales volume.
+- Marketing expenses.
+- Operating expenses.
+- Inventory levels.
+- Employee costs.
+- Customer growth.
+
+Provide:
+
+- Best-case scenario.
+- Expected-case scenario.
+- Worst-case scenario.
+- Multiple scenario comparison.
+- Sensitivity analysis.
+- Break-even analysis.
+- Monte Carlo simulation.
+- Scenario history.
+- Save and compare.
+- Interactive charts.
+
+Clearly distinguish actual data from simulated assumptions.
+
+## MODULE 10 – MULTI-MODEL AI LAB
+
+Create a dedicated AI model control center.
+
+This module is essential.
+
+### Model providers
+
+Support:
+
+- Gemini.
+- Groq.
+- Cloudflare Workers AI.
+- OpenRouter.
+- Ollama.
+
+Build an extensible provider adapter system.
+
+### Manual model selection
+
+Allow users to select:
+
+- Provider.
+- Model.
+- Temperature.
+- Maximum output tokens.
+- Top-p where supported.
+- Timeout.
+- Retry settings.
+
+Only expose parameters supported by the selected model.
+
+### Automatic model routing
+
+The backend should select models based on:
+
+- Task complexity.
+- Model capabilities.
+- Context capacity.
+- API availability.
+- Response latency.
+- Estimated cost.
+- User budget.
+- Required output format.
+
+### Model comparison
+
+Allow users to send identical tasks to multiple models.
+
+Compare:
+
+- Response quality.
+- JSON validity.
+- Latency.
+- Token usage.
+- Estimated cost.
+- Verification result.
+
+### Additional capabilities
+
+- Provider health.
+- Model registry.
+- Model history.
+- Fallback routing.
+- Provider-specific error handling.
+- Model benchmarking.
+- Task-based model selection.
+- Budget enforcement.
+- Usage analytics.
+
+Never expose API credentials in frontend code.
+
+Never fabricate model availability or claim that a provider is connected when it is not.
+
+## MODULE 11 – MULTI-AGENT ENGINE
+
+Implement specialized AI agents using LangGraph.
+
+Create:
+
+1. Supervisor Agent.
+2. Data Ingestion Agent.
+3. Data Quality Agent.
+4. Business Analyst Agent.
+5. Financial Analyst Agent.
+6. Sales Analyst Agent.
+7. Customer Analyst Agent.
+8. Forecasting Agent.
+9. Anomaly Detection Agent.
+10. Root Cause Agent.
+11. Strategy Agent.
+12. Verification Agent.
+13. Decision Agent.
+14. Reporting Agent.
+
+Features:
+
+- Sequential execution.
+- Parallel execution.
+- Conditional routing.
+- Shared state.
+- Structured agent outputs.
+- Retry mechanisms.
+- Workflow checkpoints.
+- Failure recovery.
+- Agent activity logs.
+- Agent performance monitoring.
+- Human approval checkpoints.
+
+Every agent must have a defined responsibility, input schema, output schema, prompt and permitted tools.
+
+## MODULE 12 – BUSINESS RISK AND OPPORTUNITY INTELLIGENCE
+
+Features:
+
+- Financial risk analysis.
+- Revenue concentration.
+- Customer dependency.
+- Supplier dependency.
+- Inventory risk.
+- Cash-flow risk.
+- Operational risk.
+- Growth opportunity analysis.
+- Market expansion.
+- Risk severity.
+- Opportunity scoring.
+
+## MODULE 13 – EXECUTIVE REPORT GENERATOR
+
+Features:
+
+- Executive summary.
+- Financial reports.
+- Sales reports.
+- Customer reports.
+- Forecast reports.
+- Anomaly reports.
+- Strategy reports.
+- KPI reports.
+- Monthly and quarterly reports.
+- PDF export.
+- Excel export.
+- CSV export.
+- Custom branding.
+- Scheduled reports.
+
+Generate reports using verified database results.
+
+## MODULE 14 – BUSINESS DECISION MANAGEMENT
+
+Features:
+
+- Create decisions.
+- Review AI recommendations.
+- Approve recommendations.
+- Reject recommendations.
+- Edit action plans.
+- Assign owners.
+- Set deadlines.
+- Track progress.
+- Maintain approval history.
+- Prevent duplicate actions.
+- Compare expected and actual outcomes.
+
+Require authorization and human confirmation for important operations.
+
+## MODULE 15 – CUSTOMER AND MARKET INTELLIGENCE
+
+Features:
+
+- Customer segmentation.
+- Customer retention.
+- Churn analysis.
+- Customer lifetime value.
+- Customer sentiment.
+- Product feedback.
+- Purchase patterns.
+- Competitor comparison.
+- Market trends.
+- Opportunity analysis.
+
+Use legitimate external data sources or uploaded datasets.
+
+## MODULE 16 – MARKETING INTELLIGENCE
+
+Features:
+
+- Campaign performance.
+- Conversion rates.
+- Customer acquisition cost.
+- Return on ad spend.
+- Channel analysis.
+- Campaign comparison.
+- Marketing forecasting.
+- Marketing recommendations.
+
+## MODULE 17 – HR INTELLIGENCE
+
+Features:
+
+- Employee performance analytics.
+- Workforce distribution.
+- Department analysis.
+- Hiring trends.
+- Attrition trends.
+- Workforce cost.
+- Training analytics.
+- Resource utilization.
+
+Apply appropriate access restrictions and human review to sensitive employment decisions.
+
+## MODULE 18 – INVENTORY AND SUPPLY CHAIN INTELLIGENCE
+
+Features:
+
+- Inventory optimization.
+- Demand forecasting.
+- Supplier performance.
+- Delivery analysis.
+- Stockout detection.
+- Overstock detection.
+- Reorder point calculation.
+- Lead-time analysis.
+- Supply-chain risk.
+
+## MODULE 19 – AUTOMATION AND INTEGRATIONS
+
+Features:
+
+- Scheduled analytics.
+- Automatic reporting.
+- Business alerts.
+- Email notifications.
+- Webhooks.
+- CRM connectors.
+- ERP connectors.
+- Accounting integrations.
+- Google Sheets.
+- REST API integrations.
+- Workflow templates.
+
+Build connectors as separate, reusable modules.
+
+## MODULE 20 – ENTERPRISE SECURITY AND GOVERNANCE
+
+Features:
+
+- Authentication.
+- JWT.
+- OAuth where required.
+- Organization management.
+- Role-based permissions.
+- Multi-tenant data isolation.
+- API key protection.
+- Secure file handling.
+- Prompt-injection defense.
+- PII redaction.
+- Audit logging.
+- Rate limiting.
+- Budget enforcement.
+- Access history.
+- Data retention.
+- Backup and recovery.
+- Security monitoring.
+
+---
+
+# 6. ADVANCED INNOVATION FEATURES
+
+Design the architecture so these additional capabilities can be introduced progressively:
+
+1. Business Digital Twin.
+2. Causal analysis.
+3. Explainable AI.
+4. Recommendation feedback loop.
+5. AI model benchmarking.
+6. Business knowledge graph.
+7. Continuous forecast evaluation.
+8. Autonomous recurring analyst.
+9. Intelligent data catalog.
+10. Cross-department intelligence.
+11. Multi-tenant SaaS.
+12. Decision audit intelligence.
+
+Do not implement all these before the core product works.
+
+---
+
+# 7. DETAILED FRONTEND PAGE REQUIREMENTS
+
+Create the following application pages:
+
+1. Landing Page.
+2. Login.
+3. Registration.
+4. Forgot Password.
+5. Onboarding.
+6. Organization Setup.
+7. Workspace Selector.
+8. Executive Dashboard.
+9. Data Management.
+10. Data Upload.
+11. Data Preview.
+12. Data Quality.
+13. Business Analytics.
+14. Sales Analytics.
+15. Financial Analytics.
+16. Customer Analytics.
+17. Marketing Analytics.
+18. Inventory Analytics.
+19. Ask BizMind.
+20. Forecasting.
+21. Anomaly Detection.
+22. Root Cause Analysis.
+23. Recommendations.
+24. What-If Simulator.
+25. AI Model Control Center.
+26. Model Comparison Lab.
+27. Agent Center.
+28. Agent Configuration.
+29. Workflow Builder.
+30. Workflow Execution Monitor.
+31. Verification Center.
+32. Decision Approval Center.
+33. Reports.
+34. Scheduled Reports.
+35. Business Alerts.
+36. Integrations.
+37. Team Management.
+38. Roles and Permissions.
+39. AI Usage and Costs.
+40. Audit Logs.
+41. Organization Settings.
+42. User Profile.
+43. Help and Documentation.
+
+Every page must have meaningful functionality, responsive design and proper navigation.
+
+---
+
+# 8. INTERACTIVE UI REQUIREMENTS
+
+Prioritize excellent user experience.
+
+Implement:
+
+- Interactive charts.
+- Chart filtering.
+- Date-range selectors.
+- Drill-down navigation.
+- Searchable tables.
+- Column sorting.
+- Pagination.
+- Saved filters.
+- Resizable dashboard widgets where useful.
+- Drag-and-drop file upload.
+- Live workflow execution.
+- Agent activity visualization.
+- Model comparison interface.
+- Interactive scenario sliders.
+- Scenario comparison charts.
+- Approval dialogs.
+- Real-time notification updates.
+- Toast notifications.
+- Global search.
+- Command palette.
+- Export controls.
+- Responsive navigation.
+- Accessible keyboard controls.
+
+### Dashboard KPIs
+
+Create meaningful KPI cards for:
+
+- Total Revenue.
+- Total Expenses.
+- Net Profit.
+- Profit Margin.
+- Sales Growth.
+- Total Customers.
+- Average Order Value.
+- Inventory Turnover.
+
+Each card should display:
+
+- Current value.
+- Comparison period.
+- Percentage change.
+- Trend indicator.
+- Relevant tooltip.
+- Click-through to detailed analysis.
+
+Do not show fabricated business metrics as real data.
+
+---
+
+# 9. DATABASE DESIGN
+
+Use PostgreSQL.
+
+Create proper relational tables with primary keys, foreign keys, indexes, constraints and timestamps.
+
+Required logical entities:
+
+- users
+- organizations
+- workspaces
+- memberships
+- roles
+- permissions
+- data_sources
+- datasets
+- dataset_versions
+- data_profiles
+- cleaning_jobs
+- dashboards
+- dashboard_widgets
+- kpi_definitions
+- metric_results
+- model_providers
+- model_registry
+- model_configs
+- model_usage
+- cost_records
+- agents
+- agent_versions
+- workflows
+- workflow_runs
+- agent_tasks
+- agent_outputs
+- verification_results
+- forecast_models
+- forecast_runs
+- predictions
+- anomaly_events
+- root_cause_results
+- scenarios
+- scenario_runs
+- recommendations
+- recommendation_evidence
+- decisions
+- approvals
+- execution_records
+- reports
+- notifications
+- schedules
+- audit_logs
+- security_events
+
+Use organization_id and workspace_id wherever necessary for data isolation.
+
+Use Alembic migrations.
+
+Avoid creating unnecessary duplicate tables.
+
+---
+
+# 10. API DESIGN
+
+Create RESTful FastAPI endpoints.
+
+Suggested API groups:
+
+/api/v1/auth
+/api/v1/organizations
+/api/v1/workspaces
+/api/v1/datasets
+/api/v1/data-quality
+/api/v1/analytics
+/api/v1/kpis
+/api/v1/queries
+/api/v1/forecasting
+/api/v1/anomalies
+/api/v1/root-cause
+/api/v1/simulations
+/api/v1/recommendations
+/api/v1/decisions
+/api/v1/approvals
+/api/v1/models
+/api/v1/model-routing
+/api/v1/model-comparison
+/api/v1/agents
+/api/v1/workflows
+/api/v1/executions
+/api/v1/verification
+/api/v1/reports
+/api/v1/notifications
+/api/v1/automation
+/api/v1/usage
+/api/v1/audit
+
+Use proper:
+
+- Request validation.
+- Response schemas.
+- HTTP status codes.
+- Error handling.
+- Pagination.
+- Authentication.
+- Authorization.
+- API documentation.
+
+Provide a functional OpenAPI/Swagger interface.
+
+---
+
+# 11. AI SECURITY AND RELIABILITY
+
+Implement:
+
+- Trusted system instructions.
+- Untrusted document-content isolation.
+- Prompt-injection protection.
+- Input validation.
+- Output schema validation.
+- Bounded retries.
+- Provider fallback.
+- Timeout handling.
+- Rate-limit handling.
+- Duplicate action prevention.
+- Database transaction handling.
+- Authorization checks.
+- Token budgets.
+- Cost budgets.
+- Audit logs.
+- Human approval for important actions.
+
+The system must never claim that a business action succeeded unless the backend/database confirms success.
+
+Do not send confidential datasets to free-tier AI providers without appropriate consent and privacy review.
+
+---
+
+# 12. REQUIRED CA4 EVALUATION TESTS
+
+Implement and document all ten scenarios:
+
+1. Incomplete input handling.
+2. Contradictory information detection.
+3. Hallucination detection and prevention.
+4. Invalid structured output handling.
+5. Prompt injection and instruction conflicts.
+6. Multi-model disagreement and verification.
+7. LLM provider failure and fallback.
+8. Token limit and long-context handling.
+9. Cost and budget constraints.
+10. Deterministic business rules and transaction validation.
+
+For each scenario capture:
+
+- Exact input.
+- Expected output.
+- Actual output.
+- Frontend evidence.
+- Backend evidence.
+- Database evidence where applicable.
+- PASS/FAIL result.
+- Explanation.
+
+These are mandatory acceptance tests, not merely report headings.
+
+---
+
+# 13. DEVELOPMENT STRATEGY
+
+Build the product progressively.
+
+### Stage 1 – Foundation
+
+- Inspect repository.
+- Establish frontend and backend.
+- Configure PostgreSQL.
+- Implement authentication.
+- Create dashboard layout.
+- Implement data upload.
+
+### Stage 2 – Data Intelligence
+
+- Data profiling.
+- Data cleaning.
+- KPI engine.
+- Business analytics.
+- Charts and dashboards.
+
+### Stage 3 – AI Infrastructure
+
+- Provider adapters.
+- Model registry.
+- Manual selection.
+- Automatic routing.
+- Model fallback.
+- Usage and cost tracking.
+
+### Stage 4 – Multi-Agent Intelligence
+
+- Supervisor.
+- Specialized agents.
+- LangGraph orchestration.
+- Structured outputs.
+- Independent verification.
+
+### Stage 5 – Predictive Intelligence
+
+- Forecasting.
+- Anomaly detection.
+- Root-cause analysis.
+- Recommendations.
+
+### Stage 6 – Decision Intelligence
+
+- What-if simulator.
+- Decision management.
+- Approval center.
+- Outcome tracking.
+
+### Stage 7 – Enterprise Features
+
+- Organizations.
+- Multi-tenancy.
+- Permissions.
+- Integrations.
+- Automation.
+- Audit and governance.
+
+### Stage 8 – Finalization
+
+- Testing.
+- Performance optimization.
+- Security review.
+- Documentation.
+- Docker deployment.
+- ByteXL Nimbus compatibility.
+- Deployment validation.
+
+---
+
+# 14. DEVELOPMENT RULES
+
+These rules are mandatory.
+
+1. First inspect the existing repository and report its current structure.
+2. Create a clear implementation plan.
+3. Do not delete working existing code without justification.
+4. Build actual functionality rather than static UI.
+5. Connect every frontend module to the appropriate backend API.
+6. Connect all persistent operations to PostgreSQL.
+7. Never hardcode fake AI responses.
+8. Never expose API keys in frontend code.
+9. Never fabricate provider availability.
+10. Never display demo values as live business data.
+11. Use deterministic calculations for numerical business metrics.
+12. Validate all AI-generated structured outputs.
+13. Add loading, empty, error and success states.
+14. Make every button and interaction functional.
+15. Implement authentication and authorization.
+16. Write reusable components.
+17. Use proper error handling and logging.
+18. Add automated tests.
+19. Maintain documentation.
+20. Ensure the application works at every development stage.
+
+When an external API key is missing, show a clear provider configuration state. Do not silently replace real AI functionality with hardcoded responses.
+
+Use sample datasets only in an explicitly labeled demo workspace.
+
+---
+
+# 15. REQUIRED PROJECT DELIVERABLES
+
+At completion, provide:
+
+1. Complete frontend source code.
+2. Complete backend source code.
+3. PostgreSQL schema and migrations.
+4. AI provider integrations.
+5. Model routing engine.
+6. Multi-agent workflows.
+7. Predictive analytics modules.
+8. Interactive dashboards.
+9. Working file uploads.
+10. API documentation.
+11. Environment configuration example.
+12. Docker configuration.
+13. Unit and integration tests.
+14. CA4 evaluation test evidence.
+15. Architecture diagrams.
+16. Database ER diagram.
+17. Setup instructions.
+18. User documentation.
+19. Deployment instructions.
+20. Final README.
+
+---
+
+# 16. DEFINITION OF DONE
+
+BizMind AI is not complete merely because all pages have been created.
+
+A module is complete only when:
+
+- Its frontend works.
+- Its backend endpoint works.
+- Its data flow is implemented.
+- Its database integration works where required.
+- Its loading and error states work.
+- Its validation works.
+- Its security checks work.
+- Its tests pass.
+
+The complete application must be runnable, testable and deployable.
+
+---
+
+# 17. FIRST ACTION – BEGIN DEVELOPMENT
+
+Start by inspecting the repository.
+
+Then:
+
+1. Explain the current project structure.
+2. Identify existing functionality.
+3. Identify missing components.
+4. Propose the target architecture.
+5. Create a prioritized development plan.
+6. Establish the design system.
+7. Build the application foundation.
+8. Implement the first complete end-to-end workflow.
+
+Do not attempt to generate all 20 modules as incomplete placeholders in one operation.
+
+Work incrementally, maintaining a functioning application after each stage.
+
+After completing each stage:
+
+- Run tests.
+- Fix errors.
+- Verify frontend/backend connectivity.
+- Verify database persistence.
+- Update documentation.
+- Report completed and pending work.
+
+**FINAL PRODUCT GOAL:**
+
+Build BizMind AI as a premium, interactive, intelligent and extensible enterprise-grade business intelligence and decision automation SaaS platform that combines traditional analytics, machine learning, multi-model Generative AI and multi-agent systems into one cohesive product.
